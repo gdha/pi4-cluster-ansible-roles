@@ -4,6 +4,6 @@ cffi==2.1.1
 cryptography==51.0.1
 Jinja2==3.1.6
 MarkupSafe==3.0.4
-pycparser==3.12
+pycparser==3.13
 PyYAML==6.0.5
 six==1.17.0
